@@ -1,5 +1,6 @@
 import { Container } from "@/shared/ui";
-import { Footer, Header } from "@/widgets";
+import { Header } from "@/widgets/header";
+import { Footer } from "@/widgets/footer";
 
 export default function MainLayout({ children }: LayoutProps<"/">) {
   return (
