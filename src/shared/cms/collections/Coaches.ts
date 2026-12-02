@@ -1,5 +1,6 @@
 import { CollectionConfig } from "payload";
 import { COMPANY_CITIES_OPTIONS } from "../util/options";
+import { strJoiner } from "@/shared/lib";
 
 export const Coaches: CollectionConfig = {
   slug: "coaches",
@@ -8,6 +9,7 @@ export const Coaches: CollectionConfig = {
   },
   admin: {
     description: "Секция тренеров",
+    useAsTitle: "fullName",
   },
   fields: [
     {
@@ -36,6 +38,15 @@ export const Coaches: CollectionConfig = {
       required: true,
     },
     {
+      name: "fullName",
+      type: "text",
+      label: { en: "Full name", ru: "ФИО" },
+      admin: {
+        description: "Формируется автоматически после сохранения сущности",
+        readOnly: true,
+      },
+    },
+    {
       name: "jobTitle",
       type: "text",
       label: { en: "School job title", ru: "Должность в школе" },
@@ -55,6 +66,14 @@ export const Coaches: CollectionConfig = {
       required: true,
     },
   ],
+  hooks: {
+    beforeChange: [
+      ({ data }) => {
+        const fullName = strJoiner([data.lastName, data.firstName, data.patronymicName], " ");
+        return { ...data, fullName };
+      },
+    ],
+  },
   orderable: true,
   disableBulkEdit: true,
 };
