@@ -8,7 +8,7 @@ import { FooterNav } from "./footer-nav";
 import { ScrollToTop } from "./scroll-to-top";
 import { formatPhone, getPhoneHref } from "@/shared/lib";
 import { Container } from "@/shared/ui";
-import { SignUpForWorkoutBtn } from "@/features";
+import { SignUpForWorkoutBtn } from "@/features/sign-up-for-workout-btn";
 
 export async function Footer() {
   const payload = await getPayloadClient();

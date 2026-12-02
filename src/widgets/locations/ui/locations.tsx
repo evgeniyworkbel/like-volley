@@ -1,4 +1,4 @@
-import { LocationsMap } from "@/features";
+import { LocationsMap } from "@/features/locations-map";
 import { locationsSectionId } from "@/shared/constants";
 import { SectionTitle } from "@/shared/ui";
 
