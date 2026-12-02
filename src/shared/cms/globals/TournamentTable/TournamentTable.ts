@@ -8,6 +8,10 @@ export const TournamentTable: GlobalConfig = {
       name: "divisions",
       type: "array",
       label: { en: "Divisions", ru: "Дивизионы" },
+      labels: {
+        singular: { en: "division", ru: "дивизион" },
+        plural: { en: "divisions", ru: "дивизионы" },
+      },
       admin: {
         components: { RowLabel: "/globals/TournamentTable/ui/DivisionRowLabel.tsx" },
         initCollapsed: true,
@@ -24,6 +28,10 @@ export const TournamentTable: GlobalConfig = {
           name: "subgroups",
           type: "array",
           label: { en: "Subgroups", ru: "Подгруппы" },
+          labels: {
+            singular: { en: "subgroup", ru: "подгруппа" },
+            plural: { en: "subgroups", ru: "подгруппы" },
+          },
           admin: {
             components: { RowLabel: "/globals/TournamentTable/ui/SubgroupRowLabel.tsx" },
             initCollapsed: true,
@@ -34,18 +42,20 @@ export const TournamentTable: GlobalConfig = {
               type: "text",
               label: { en: "Subgroup name", ru: "Имя подгруппы" },
               required: true,
-              unique: true,
             },
             {
               name: "teamResults",
               type: "array",
               label: { en: "Teams results", ru: "Командные результаты" },
+              labels: {
+                singular: { en: "team result", ru: "командные результат" },
+                plural: { en: "team results", ru: "командные результаты" },
+              },
               fields: [
                 {
                   name: "teamName",
                   type: "text",
                   required: true,
-                  unique: true,
                 },
                 {
                   name: "score",
