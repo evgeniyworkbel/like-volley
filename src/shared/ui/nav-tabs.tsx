@@ -3,7 +3,7 @@ import { LinkHref } from "../types";
 import { cn } from "../lib";
 
 export type NavTabItemModel = {
-  id?: number;
+  id?: number | string;
   label: string;
   href: LinkHref;
   isActive: boolean;
