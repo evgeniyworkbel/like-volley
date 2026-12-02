@@ -7,3 +7,5 @@ export { Select } from "./select";
 export { Container } from "./container";
 export { NavArrow } from "./nav-arrow";
 export { ContainerWithShadow } from "./container-with-shadow";
+export { NavTabs } from "./nav-tabs";
+export type { NavTabItemModel } from "./nav-tabs";
