@@ -110,12 +110,14 @@ export interface Config {
     owner: Owner;
     policy: Policy;
     "offer-agreement": OfferAgreement;
+    "tournament-table": TournamentTable;
   };
   globalsSelect: {
     "company-info": CompanyInfoSelect<false> | CompanyInfoSelect<true>;
     owner: OwnerSelect<false> | OwnerSelect<true>;
     policy: PolicySelect<false> | PolicySelect<true>;
     "offer-agreement": OfferAgreementSelect<false> | OfferAgreementSelect<true>;
+    "tournament-table": TournamentTableSelect<false> | TournamentTableSelect<true>;
   };
   locale: null;
   widgets: {
@@ -209,6 +211,10 @@ export interface Coach {
   lastName: string;
   firstName: string;
   patronymicName: string;
+  /**
+   * Формируется автоматически после сохранения сущности
+   */
+  fullName?: string | null;
   jobTitle: string;
   description: string;
   city: "brest" | "minsk";
@@ -507,6 +513,7 @@ export interface CoachesSelect<T extends boolean = true> {
   lastName?: T;
   firstName?: T;
   patronymicName?: T;
+  fullName?: T;
   jobTitle?: T;
   description?: T;
   city?: T;
@@ -722,6 +729,35 @@ export interface OfferAgreement {
 }
 /**
  * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "tournament-table".
+ */
+export interface TournamentTable {
+  id: number;
+  divisions?:
+    | {
+        divisionName: string;
+        subgroups?:
+          | {
+              subgroupName: string;
+              teamResults?:
+                | {
+                    teamName: string;
+                    score: number;
+                    coach?: (number | null) | Coach;
+                    id?: string | null;
+                  }[]
+                | null;
+              id?: string | null;
+            }[]
+          | null;
+        id?: string | null;
+      }[]
+    | null;
+  updatedAt?: string | null;
+  createdAt?: string | null;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
  * via the `definition` "company-info_select".
  */
 export interface CompanyInfoSelect<T extends boolean = true> {
@@ -767,6 +803,35 @@ export interface PolicySelect<T extends boolean = true> {
 export interface OfferAgreementSelect<T extends boolean = true> {
   title?: T;
   content?: T;
+  updatedAt?: T;
+  createdAt?: T;
+  globalType?: T;
+}
+/**
+ * This interface was referenced by `Config`'s JSON-Schema
+ * via the `definition` "tournament-table_select".
+ */
+export interface TournamentTableSelect<T extends boolean = true> {
+  divisions?:
+    | T
+    | {
+        divisionName?: T;
+        subgroups?:
+          | T
+          | {
+              subgroupName?: T;
+              teamResults?:
+                | T
+                | {
+                    teamName?: T;
+                    score?: T;
+                    coach?: T;
+                    id?: T;
+                  };
+              id?: T;
+            };
+        id?: T;
+      };
   updatedAt?: T;
   createdAt?: T;
   globalType?: T;
