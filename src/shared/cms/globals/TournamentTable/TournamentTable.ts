@@ -51,6 +51,10 @@ export const TournamentTable: GlobalConfig = {
                 singular: { en: "team result", ru: "командные результат" },
                 plural: { en: "team results", ru: "командные результаты" },
               },
+              admin: {
+                components: { RowLabel: "/globals/TournamentTable/ui/TeamResultRowLabel.tsx" },
+                initCollapsed: true,
+              },
               fields: [
                 {
                   name: "teamName",
