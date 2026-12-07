@@ -35,6 +35,9 @@ export function Navbar({ className, phoneLinkClassName, data, onLinkClick }: Nav
       <Link href={navLinks.blog.href} onClick={onLinkClick}>
         {navLinks.blog.title}
       </Link>
+      <Link href={navLinks.tournaments.href} onClick={onLinkClick}>
+        {navLinks.tournaments.title}
+      </Link>
       <a
         className={phoneLinkClassName}
         href={getPhoneHref(mobilePhone)}
