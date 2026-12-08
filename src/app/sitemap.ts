@@ -11,6 +11,10 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const photoAlbums = await payload.find({
     collection: "photo-albums",
   });
+  // todo: если появится полноценный функционал для турниров, то обновить маппинг
+  const tournamentTable = await payload.findGlobal({
+    slug: "tournament-table",
+  });
   const offerAgreement = await payload.findGlobal({
     slug: "offer-agreement",
   });
@@ -45,6 +49,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     {
       url: `${serverUrl}/photo-albums`,
       lastModified: latestPhotoAlbum ? new Date(latestPhotoAlbum.updatedAt) : now,
+      changeFrequency: "monthly",
+      priority: 0.1,
+    },
+    {
+      url: `${serverUrl}/tournaments`,
+      lastModified: tournamentTable.updatedAt ? new Date(tournamentTable.updatedAt) : now,
       changeFrequency: "monthly",
       priority: 0.1,
     },
