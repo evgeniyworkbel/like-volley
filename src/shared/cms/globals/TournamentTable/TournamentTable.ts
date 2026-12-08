@@ -14,7 +14,6 @@ export const TournamentTable: GlobalConfig = {
       },
       admin: {
         components: { RowLabel: "/globals/TournamentTable/ui/DivisionRowLabel.tsx" },
-        initCollapsed: true,
       },
       fields: [
         {
@@ -34,7 +33,6 @@ export const TournamentTable: GlobalConfig = {
           },
           admin: {
             components: { RowLabel: "/globals/TournamentTable/ui/SubgroupRowLabel.tsx" },
-            initCollapsed: true,
           },
           fields: [
             {
@@ -48,12 +46,11 @@ export const TournamentTable: GlobalConfig = {
               type: "array",
               label: { en: "Teams results", ru: "Командные результаты" },
               labels: {
-                singular: { en: "team result", ru: "командные результат" },
+                singular: { en: "team result", ru: "командный результат" },
                 plural: { en: "team results", ru: "командные результаты" },
               },
               admin: {
                 components: { RowLabel: "/globals/TournamentTable/ui/TeamResultRowLabel.tsx" },
-                initCollapsed: true,
               },
               fields: [
                 {
