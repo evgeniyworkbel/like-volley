@@ -16,7 +16,7 @@ export function Navbar({ className, phoneLinkClassName, data, onLinkClick }: Nav
   return (
     <nav
       className={cn(
-        "flex items-center gap-15 font-bold xl:text-lg [&>a:hover]:underline",
+        "flex items-center gap-10 font-bold xl:text-lg [&>a:hover]:underline",
         className,
       )}
     >
