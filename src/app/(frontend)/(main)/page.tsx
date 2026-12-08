@@ -1,18 +1,16 @@
 import { getServerSideURL, mergeOpenGraph } from "@/shared/lib";
 import { ContainerWithShadow } from "@/shared/ui";
-import {
-  Hero,
-  Advantages,
-  SignUpForWorkout,
-  Faq,
-  GiftCertificates,
-  Banner,
-  Gallery,
-  Coaches,
-  Locations,
-  Reviews,
-  MainPosts,
-} from "@/widgets";
+import { Hero } from "@/widgets/hero";
+import { Advantages } from "@/widgets/advantages";
+import { SignUpForWorkout } from "@/widgets/sign-up-for-workout";
+import { Faq } from "@/widgets/faq";
+import { GiftCertificates } from "@/widgets/gift-certificates";
+import { Banner } from "@/widgets/banner";
+import { Gallery } from "@/widgets/gallery";
+import { Coaches } from "@/widgets/coaches";
+import { Locations } from "@/widgets/locations";
+import { Reviews } from "@/widgets/reviews";
+import { MainPosts } from "@/widgets/main-posts";
 import { Metadata } from "next";
 
 export function generateMetadata(): Metadata {

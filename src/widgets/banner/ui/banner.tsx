@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { SignUpForWorkoutBtn } from "@/features";
+import { SignUpForWorkoutBtn } from "@/features/sign-up-for-workout-btn";
 
 export function Banner() {
   return (

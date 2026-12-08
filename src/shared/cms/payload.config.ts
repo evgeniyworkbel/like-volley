@@ -23,6 +23,7 @@ import { Owner } from "./globals/Owner";
 import { PolicyPage } from "./globals/PolicyPage";
 import { CompanyInfo } from "./globals/CompanyInfo";
 import { OfferAgreementPage } from "./globals/OfferAgreementPage";
+import { TournamentTable } from "./globals/TournamentTable";
 
 const filename = fileURLToPath(import.meta.url);
 const dirname = path.dirname(filename);
@@ -50,7 +51,7 @@ export default buildConfig({
     Posts,
     PhotoAlbums,
   ],
-  globals: [CompanyInfo, Owner, PolicyPage, OfferAgreementPage],
+  globals: [CompanyInfo, Owner, PolicyPage, OfferAgreementPage, TournamentTable],
   editor: lexicalEditor({
     features: ({ defaultFeatures }) => [...defaultFeatures, EXPERIMENTAL_TableFeature()],
   }),

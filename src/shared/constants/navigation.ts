@@ -45,6 +45,10 @@ export const navLinks = {
     title: "Новости",
     href: "/blog",
   },
+  tournaments: {
+    title: "Турниры",
+    href: "/tournaments",
+  },
   photoAlbums: {
     title: "Фотоальбомы",
     href: "/photo-albums",

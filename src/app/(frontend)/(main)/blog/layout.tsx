@@ -11,7 +11,7 @@ export default async function BlogLayout({ children }: LayoutProps<"/blog">) {
   return (
     <div>
       <Suspense fallback={null}>
-        <BlogNavigation items={categoriesData} />
+        <BlogNavigation categoriesData={categoriesData} />
       </Suspense>
       {children}
     </div>

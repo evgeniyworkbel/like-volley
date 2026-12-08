@@ -2,7 +2,7 @@ import Image from "next/image";
 import { convertLexicalToHTML } from "@payloadcms/richtext-lexical/html";
 import { DateWithReadTime } from "@/entities/blog";
 import { getPayloadClient, toImgAttrs } from "@/shared/cms";
-import { PopularPosts } from "@/widgets";
+import { PopularPosts } from "@/widgets/popular-posts";
 import { SharePost } from "@/features/share-post";
 import { Metadata } from "next";
 import { getServerSideURL, mergeOpenGraph } from "@/shared/lib";

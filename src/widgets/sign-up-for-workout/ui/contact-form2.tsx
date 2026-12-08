@@ -1,6 +1,6 @@
 import Image from "next/image";
 import { SectionTitle } from "@/shared/ui";
-import { SignUpForWorkoutBtn } from "@/features";
+import { SignUpForWorkoutBtn } from "@/features/sign-up-for-workout-btn";
 import { InfiniteAdsLine } from "./infinite-ads-line";
 
 export function Form2() {
