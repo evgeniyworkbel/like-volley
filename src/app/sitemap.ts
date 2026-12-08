@@ -43,15 +43,15 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       priority: 0.5,
     })),
     {
-      url: `${serverUrl}/offer-agreement`,
-      lastModified: offerAgreement.updatedAt ? new Date(offerAgreement.updatedAt) : now,
-      changeFrequency: "yearly",
-      priority: 0.1,
-    },
-    {
       url: `${serverUrl}/photo-albums`,
       lastModified: latestPhotoAlbum ? new Date(latestPhotoAlbum.updatedAt) : now,
       changeFrequency: "monthly",
+      priority: 0.1,
+    },
+    {
+      url: `${serverUrl}/offer-agreement`,
+      lastModified: offerAgreement.updatedAt ? new Date(offerAgreement.updatedAt) : now,
+      changeFrequency: "yearly",
       priority: 0.1,
     },
     {
