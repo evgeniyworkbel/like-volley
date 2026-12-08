@@ -14,7 +14,6 @@ export const TournamentTable: GlobalConfig = {
       },
       admin: {
         components: { RowLabel: "/globals/TournamentTable/ui/DivisionRowLabel.tsx" },
-        initCollapsed: true,
       },
       fields: [
         {
@@ -34,7 +33,6 @@ export const TournamentTable: GlobalConfig = {
           },
           admin: {
             components: { RowLabel: "/globals/TournamentTable/ui/SubgroupRowLabel.tsx" },
-            initCollapsed: true,
           },
           fields: [
             {
@@ -53,7 +51,6 @@ export const TournamentTable: GlobalConfig = {
               },
               admin: {
                 components: { RowLabel: "/globals/TournamentTable/ui/TeamResultRowLabel.tsx" },
-                initCollapsed: true,
               },
               fields: [
                 {
