@@ -1,4 +1,6 @@
 import type { CollectionConfig } from "payload";
+import { ROLES_OPTIONS } from "../util/options";
+import { isAdmin } from "../util/predicates";
 
 export const Users: CollectionConfig = {
   slug: "users",
@@ -11,6 +13,11 @@ export const Users: CollectionConfig = {
   },
   auth: true,
   access: {
+    create: async ({ req }) => {
+      const { user } = req;
+      if (!user) return false;
+      return isAdmin(user.role);
+    },
     update: async ({ req, id }) => {
       const { user } = req;
       if (!user || user.id === id) return false;
@@ -23,6 +30,13 @@ export const Users: CollectionConfig = {
     },
   },
   fields: [
+    {
+      name: "role",
+      type: "select",
+      label: { en: "Role", ru: "Роль" },
+      options: ROLES_OPTIONS,
+      required: true,
+    },
     {
       name: "canDeleteUsers",
       type: "checkbox",
