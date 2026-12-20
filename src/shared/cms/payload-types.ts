@@ -156,7 +156,6 @@ export interface UserAuthOperations {
 export interface User {
   id: number;
   role?: ("admin" | "contentManager") | null;
-  canDeleteUsers?: boolean | null;
   updatedAt: string;
   createdAt: string;
   deletedAt?: string | null;
@@ -468,7 +467,6 @@ export interface PayloadMigration {
  */
 export interface UsersSelect<T extends boolean = true> {
   role?: T;
-  canDeleteUsers?: T;
   updatedAt?: T;
   createdAt?: T;
   deletedAt?: T;

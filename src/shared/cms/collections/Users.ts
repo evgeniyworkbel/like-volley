@@ -31,7 +31,7 @@ export const Users: CollectionConfig = {
     delete: async ({ req, id }) => {
       const { user } = req;
       if (!user || user.id === id) return false;
-      return Boolean(user.canDeleteUsers);
+      return isAdmin(user.role);
     },
   },
   fields: [
@@ -42,12 +42,6 @@ export const Users: CollectionConfig = {
       options: ROLES_OPTIONS,
       // todo: сделать обязательным, когда всем назначу роли
       // required: true,
-    },
-    {
-      name: "canDeleteUsers",
-      type: "checkbox",
-      label: { en: "Can delete users", ru: "Разрешить удаление юзеров" },
-      defaultValue: false,
     },
   ],
   trash: true,
