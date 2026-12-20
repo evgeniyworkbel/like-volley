@@ -7,3 +7,8 @@ export type IconProps = Pick<
   React.SVGAttributes<SVGElement>,
   "className" | "width" | "height" | "onClick"
 >;
+
+export type Option<Value extends string = string> = {
+  label: string;
+  value: Value;
+};
