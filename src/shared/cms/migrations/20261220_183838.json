@@ -105,14 +105,7 @@
           "type": "enum_users_role",
           "typeSchema": "public",
           "primaryKey": false,
-          "notNull": true
-        },
-        "can_delete_users": {
-          "name": "can_delete_users",
-          "type": "boolean",
-          "primaryKey": false,
-          "notNull": false,
-          "default": false
+          "notNull": false
         },
         "updated_at": {
           "name": "updated_at",
@@ -2805,6 +2798,6 @@
     "tables": {},
     "columns": {}
   },
-  "id": "6d368cc0-6a9d-4964-b267-01357f921681",
+  "id": "0ee71b2e-ed90-414d-ae3a-2a8eedd3c39d",
   "prevId": "00000000-0000-0000-0000-000000000000"
 }
