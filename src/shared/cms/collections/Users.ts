@@ -13,6 +13,11 @@ export const Users: CollectionConfig = {
   },
   auth: true,
   access: {
+    read: async ({ req }) => {
+      const { user } = req;
+      if (!user) return false;
+      return isAdmin(user.role);
+    },
     create: async ({ req }) => {
       const { user } = req;
       if (!user) return false;
@@ -35,7 +40,8 @@ export const Users: CollectionConfig = {
       type: "select",
       label: { en: "Role", ru: "Роль" },
       options: ROLES_OPTIONS,
-      required: true,
+      // todo: сделать обязательным, когда всем назначу роли
+      // required: true,
     },
     {
       name: "canDeleteUsers",
