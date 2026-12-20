@@ -21,7 +21,7 @@ export const Users: CollectionConfig = {
     update: async ({ req, id }) => {
       const { user } = req;
       if (!user || user.id === id) return false;
-      return Boolean(user.canDeleteUsers);
+      return isAdmin(user.role);
     },
     delete: async ({ req, id }) => {
       const { user } = req;
