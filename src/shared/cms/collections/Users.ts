@@ -40,8 +40,7 @@ export const Users: CollectionConfig = {
       type: "select",
       label: { en: "Role", ru: "Роль" },
       options: ROLES_OPTIONS,
-      // todo: сделать обязательным, когда всем назначу роли
-      // required: true,
+      required: true,
     },
   ],
   trash: true,
