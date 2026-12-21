@@ -1,8 +1,13 @@
 import { GlobalConfig } from "payload";
+import { hasAdminAccess } from "../util/predicates";
 
 export const Owner: GlobalConfig = {
   slug: "owner",
   label: { en: "Owner", ru: "Основатель школы" },
+  access: {
+    read: hasAdminAccess,
+    update: hasAdminAccess,
+  },
   fields: [
     {
       name: "photo",

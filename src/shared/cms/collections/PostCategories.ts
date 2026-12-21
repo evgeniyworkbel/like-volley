@@ -1,4 +1,5 @@
 import type { CollectionConfig } from "payload";
+import { hasAdminOrContentManagerAccess } from "../util/predicates";
 
 export const PostCategories: CollectionConfig = {
   slug: "post-categories",
@@ -8,6 +9,12 @@ export const PostCategories: CollectionConfig = {
   admin: {
     description: "Категории постов",
     useAsTitle: "label",
+  },
+  access: {
+    read: hasAdminOrContentManagerAccess,
+    create: hasAdminOrContentManagerAccess,
+    update: hasAdminOrContentManagerAccess,
+    delete: hasAdminOrContentManagerAccess,
   },
   fields: [
     {

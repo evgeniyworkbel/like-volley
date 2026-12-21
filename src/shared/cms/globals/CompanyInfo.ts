@@ -1,8 +1,13 @@
 import { GlobalConfig } from "payload";
+import { hasAdminAccess } from "../util/predicates";
 
 export const CompanyInfo: GlobalConfig = {
   slug: "company-info",
   label: { en: "Company info", ru: "Информация о компании" },
+  access: {
+    read: hasAdminAccess,
+    update: hasAdminAccess,
+  },
   fields: [
     {
       name: "legalName",

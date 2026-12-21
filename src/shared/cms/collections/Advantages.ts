@@ -1,4 +1,5 @@
 import { CollectionConfig } from "payload";
+import { hasAdminAccess } from "../util/predicates";
 
 export const Advantages: CollectionConfig = {
   slug: "advantages",
@@ -7,6 +8,12 @@ export const Advantages: CollectionConfig = {
   },
   admin: {
     description: "Секция преимуществ",
+  },
+  access: {
+    read: hasAdminAccess,
+    create: hasAdminAccess,
+    update: hasAdminAccess,
+    delete: hasAdminAccess,
   },
   fields: [
     {

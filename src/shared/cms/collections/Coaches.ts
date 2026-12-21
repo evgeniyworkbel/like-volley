@@ -1,6 +1,7 @@
 import { CollectionConfig } from "payload";
 import { COMPANY_CITIES_OPTIONS } from "../util/options";
 import { strJoiner } from "@/shared/lib";
+import { hasAdminAccess } from "../util/predicates";
 
 export const Coaches: CollectionConfig = {
   slug: "coaches",
@@ -10,6 +11,12 @@ export const Coaches: CollectionConfig = {
   admin: {
     description: "Секция тренеров",
     useAsTitle: "fullName",
+  },
+  access: {
+    read: hasAdminAccess,
+    create: hasAdminAccess,
+    update: hasAdminAccess,
+    delete: hasAdminAccess,
   },
   fields: [
     {

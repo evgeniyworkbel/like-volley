@@ -1,8 +1,13 @@
 import { GlobalConfig } from "payload";
+import { hasAdminAccess } from "../util/predicates";
 
 export const OfferAgreementPage: GlobalConfig = {
   slug: "offer-agreement",
   label: { en: "Offer agreement", ru: "Договор оферты" },
+  access: {
+    read: hasAdminAccess,
+    update: hasAdminAccess,
+  },
   fields: [
     {
       name: "title",

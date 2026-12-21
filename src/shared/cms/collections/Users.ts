@@ -1,6 +1,6 @@
 import type { CollectionConfig } from "payload";
 import { ROLES_OPTIONS } from "../util/options";
-import { isAdmin } from "../util/predicates";
+import { hasAdminAccess, isAdmin } from "../util/predicates";
 
 export const Users: CollectionConfig = {
   slug: "users",
@@ -13,16 +13,8 @@ export const Users: CollectionConfig = {
   },
   auth: true,
   access: {
-    read: async ({ req }) => {
-      const { user } = req;
-      if (!user) return false;
-      return isAdmin(user.role);
-    },
-    create: async ({ req }) => {
-      const { user } = req;
-      if (!user) return false;
-      return isAdmin(user.role);
-    },
+    read: hasAdminAccess,
+    create: hasAdminAccess,
     update: async ({ req, id }) => {
       const { user } = req;
       if (!user || user.id === id) return false;
