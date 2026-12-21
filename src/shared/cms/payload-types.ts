@@ -155,7 +155,7 @@ export interface UserAuthOperations {
  */
 export interface User {
   id: number;
-  role?: ("admin" | "contentManager") | null;
+  role: "admin" | "contentManager";
   updatedAt: string;
   createdAt: string;
   deletedAt?: string | null;

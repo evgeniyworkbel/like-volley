@@ -1,4 +1,5 @@
 import type { CollectionConfig } from "payload";
+import { hasAdminOrContentManagerAccess } from "../util/predicates";
 
 export const Media: CollectionConfig = {
   slug: "media",
@@ -7,7 +8,10 @@ export const Media: CollectionConfig = {
     plural: { en: "Media", ru: "Медиа" },
   },
   access: {
-    read: () => true,
+    read: hasAdminOrContentManagerAccess,
+    create: hasAdminOrContentManagerAccess,
+    update: hasAdminOrContentManagerAccess,
+    delete: hasAdminOrContentManagerAccess,
   },
   fields: [
     {

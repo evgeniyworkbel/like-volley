@@ -1,4 +1,5 @@
 import { CollectionConfig } from "payload";
+import { hasAdminAccess } from "../util/predicates";
 
 export const PhotoAlbums: CollectionConfig = {
   slug: "photo-albums",
@@ -7,6 +8,12 @@ export const PhotoAlbums: CollectionConfig = {
   },
   admin: {
     description: "Коллекция фотоальбомов",
+  },
+  access: {
+    read: hasAdminAccess,
+    create: hasAdminAccess,
+    update: hasAdminAccess,
+    delete: hasAdminAccess,
   },
   fields: [
     {
