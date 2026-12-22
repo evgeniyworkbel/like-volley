@@ -13,11 +13,17 @@ export const Users: CollectionConfig = {
   },
   auth: true,
   access: {
-    read: hasAdminAccess,
+    read: ({ req, id }) => {
+      const { user } = req;
+      if (!user) return false;
+      if (user.id === id) return true;
+      return isAdmin(user.role);
+    },
     create: hasAdminAccess,
     update: async ({ req, id }) => {
       const { user } = req;
-      if (!user || user.id === id) return false;
+      if (!user) return false;
+      if (user.id === id) return true;
       return isAdmin(user.role);
     },
     delete: async ({ req, id }) => {
@@ -33,6 +39,13 @@ export const Users: CollectionConfig = {
       label: { en: "Role", ru: "Роль" },
       options: ROLES_OPTIONS,
       required: true,
+      access: {
+        read: ({ req }) => {
+          const { user } = req;
+          if (!user) return false;
+          return isAdmin(user.role);
+        },
+      },
     },
   ],
   trash: true,
