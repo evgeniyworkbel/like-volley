@@ -20,13 +20,13 @@ export const Users: CollectionConfig = {
       return isAdmin(user.role);
     },
     create: hasAdminAccess,
-    update: async ({ req, id }) => {
+    update: ({ req, id }) => {
       const { user } = req;
       if (!user) return false;
       if (user.id === id) return true;
       return isAdmin(user.role);
     },
-    delete: async ({ req, id }) => {
+    delete: ({ req, id }) => {
       const { user } = req;
       if (!user || user.id === id) return false;
       return isAdmin(user.role);
