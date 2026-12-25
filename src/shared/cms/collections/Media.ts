@@ -8,7 +8,8 @@ export const Media: CollectionConfig = {
     plural: { en: "Media", ru: "Медиа" },
   },
   access: {
-    read: hasAdminOrContentManagerAccess,
+    // read нельзя ограничивать, т.к. обычные юзеры не смогут видеть медиа непосредственно на сайте
+    read: () => true,
     create: hasAdminOrContentManagerAccess,
     update: hasAdminOrContentManagerAccess,
     delete: hasAdminOrContentManagerAccess,
