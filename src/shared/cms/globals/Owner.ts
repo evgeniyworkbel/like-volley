@@ -35,7 +35,7 @@ export const Owner: GlobalConfig = {
     {
       name: "jobTitle",
       type: "text",
-      label: { en: "School job title", ru: "Должность в школе" },
+      label: { en: "School job title", ru: "Должность в клубе" },
       required: true,
     },
     {
