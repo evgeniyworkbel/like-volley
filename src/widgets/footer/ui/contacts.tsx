@@ -17,22 +17,22 @@ export function Contacts({ className, data }: ContactsProps) {
         href={getPhoneHref(mobilePhone)}
         target="_self"
         src="/phone.svg"
-        alt="Декоративная иконка телефона клуба волейбола Like Volley"
+        alt="Декоративная иконка телефона клуба любителей волейбола Like Volley"
       />
       <SocialLink
         href={contactsLinks.locations.href}
         src="/location.svg"
-        alt="Декоративная иконка локации клуба волейбола Like Volley"
+        alt="Декоративная иконка локации клуба любителей волейбола Like Volley"
       />
       <SocialLink
         href={contactsLinks.instagram.href}
         src="/instagram.svg"
-        alt="Декоративная иконка Instagram клуба волейбола Like Volley"
+        alt="Декоративная иконка Instagram клуба любителей волейбола Like Volley"
       />
       <SocialLink
         href={contactsLinks.telegram.href}
         src="/telegram.svg"
-        alt="Декоративная иконка Telegram клуба волейбола Like Volley"
+        alt="Декоративная иконка Telegram клуба любителей волейбола Like Volley"
       />
     </div>
   );

@@ -23,7 +23,7 @@ export async function Header() {
             src="/logo.svg"
             width={122}
             height={76}
-            alt="Логотип клуба волейбола Like Volley"
+            alt="Логотип клуба любителей волейбола Like Volley"
           />
         </Link>
         <Navbar className="hidden xl:flex" data={companyInfo} />

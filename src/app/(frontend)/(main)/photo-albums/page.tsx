@@ -6,7 +6,7 @@ import { getServerSideURL, mergeOpenGraph } from "@/shared/lib";
 export function generateMetadata(): Metadata {
   const pageTitle = "Фотоальбомы";
   const pageDescription =
-    "Живые моменты клуба волейбола в фотографиях: игры, победы, тренировки и командный дух. Загляните в наши альбомы — там всё самое яркое";
+    "Живые моменты клуба любителей волейбола в фотографиях: игры, победы, тренировки и командный дух. Загляните в наши альбомы — там всё самое яркое";
   const canonicalUrl = `${getServerSideURL()}/photo-albums`;
 
   return {
