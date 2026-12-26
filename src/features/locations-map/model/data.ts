@@ -138,9 +138,8 @@ export const locationsMarkers: Record<CompanyCities, Array<DefaultMarkerProps>> 
       ...initialMarkerProps,
       id: "b4",
       title: "пр. Машерова, 33 (СШ №13)",
-      // todo: поменять координаты и ссылку после того как денис добавил филиал на яндекс карту
       coordinates: [23.699837, 52.086615],
-      redirectLink: "https://yandex.by/maps/-/CPxoBX6C",
+      redirectLink: "https://yandex.by/maps/-/CXtg7P9o",
     },
   ],
 };
