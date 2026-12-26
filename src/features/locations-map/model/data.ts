@@ -110,6 +110,22 @@ export const locationsMarkers: Record<CompanyCities, Array<DefaultMarkerProps>> 
       coordinates: [27.635637, 53.924574],
       redirectLink: "https://yandex.ru/maps/-/CXUzEEjM",
     },
+    {
+      ...initialMarkerProps,
+      id: "m11",
+      title: "пр-т Независимости, 99, БГАТУ",
+      coordinates: [27.622395, 53.927289],
+      // todo: добавить ссылку после того как Денис добавит филиал
+      redirectLink: "https://yandex.by/maps/-/CXtkYLmJ",
+    },
+    {
+      ...initialMarkerProps,
+      id: "m12",
+      title: "ул. Натуралистов, 10, БГАТУ",
+      coordinates: [27.618146, 53.928328],
+      // todo: добавить ссылку после того как Денис добавит филиал
+      redirectLink: "https://yandex.by/maps/-/CXtk4FJA",
+    },
   ],
   brest: [
     {
