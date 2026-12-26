@@ -19,7 +19,7 @@ export async function OwnerCard() {
           </h3>
           <p className="text-center text-foreground-secondary">
             {owner.jobTitle}&nbsp;
-            <span className="text-accent-orange">LikeVolley</span>
+            <span className="text-accent-orange">Like Volley</span>
           </p>
         </hgroup>
         <p className="flex max-w-76 items-center text-center text-sm xl:max-w-151 xl:text-left xl:text-lg">

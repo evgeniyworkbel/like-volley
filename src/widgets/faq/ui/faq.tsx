@@ -42,7 +42,7 @@ export async function Faq() {
           <div className="relative flex aspect-[1.01] w-80 xl:w-146.5">
             <Image
               src="/faq.webp"
-              alt="Фото ученика школы"
+              alt="Фото ученика клуба Like Volley"
               sizes="(max-width: 1279px) 320px, 585px"
               fill
             />

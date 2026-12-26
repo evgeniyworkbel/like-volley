@@ -3,7 +3,7 @@ import { hasAdminAccess } from "../util/predicates";
 
 export const Owner: GlobalConfig = {
   slug: "owner",
-  label: { en: "Owner", ru: "Основатель школы" },
+  label: { en: "Owner", ru: "Основатель клуба" },
   access: {
     read: hasAdminAccess,
     update: hasAdminAccess,

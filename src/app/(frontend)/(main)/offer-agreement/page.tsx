@@ -11,7 +11,7 @@ export async function generateMetadata(): Promise<Metadata> {
 
   const pageTitle = offerAgreement.title;
   const pageDescription =
-    "Договор оферты школы волейбола: правила записи в секцию, стоимость занятий, порядок оплаты и возврата. Условия оказания услуг для учеников и родителей";
+    "Договор оферты клуба волейбола: правила записи в секцию, стоимость занятий, порядок оплаты и возврата. Условия оказания услуг для учеников и родителей";
   const canonicalUrl = `${getServerSideURL()}/offer-agreement`;
 
   return {

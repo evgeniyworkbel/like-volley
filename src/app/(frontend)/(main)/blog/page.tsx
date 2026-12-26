@@ -9,7 +9,7 @@ import { Metadata } from "next";
 export function generateMetadata(): Metadata {
   const pageTitle = "Новости и блог";
   const pageDescription =
-    "Новости и статьи школы волейбола: советы тренеров, разбор техники, события, турниры и жизнь учеников. Читайте свежие материалы в нашем блоге";
+    "Новости и статьи клуба волейбола: советы тренеров, разбор техники, события, турниры и жизнь учеников. Читайте свежие материалы в нашем блоге";
   const canonicalUrl = `${getServerSideURL()}/blog`;
 
   return {
