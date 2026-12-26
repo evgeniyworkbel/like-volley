@@ -8,8 +8,9 @@ export function Hero() {
     <section className="relative flex overflow-hidden px-5 py-10 text-black xl:py-25 xl:pt-17 xl:pl-24.5">
       <div className="z-10 mx-auto flex flex-col items-center gap-27.5 md:gap-29.5 xl:mx-0 xl:items-start">
         <hgroup className="flex flex-col gap-12 text-center md:max-w-180 xl:gap-5 xl:text-left">
-          <h1 className="font-inter text-[32px] font-bold text-foreground md:text-6xl xl:text-6xl/21">
-            Школа волейбола для&nbsp;<span className="text-accent-orange">детей</span>&nbsp;
+          <h1 className="font-inter text-[32px] font-bold text-balance text-foreground md:text-6xl xl:text-6xl/21">
+            Клуб любителей волейбола для&nbsp;<span className="text-accent-orange">детей</span>
+            &nbsp;
             <br className="md:hidden" />и<span className="text-accent-blue">&nbsp;взрослыx</span>
           </h1>
           <p className="text-[18px] font-medium">
