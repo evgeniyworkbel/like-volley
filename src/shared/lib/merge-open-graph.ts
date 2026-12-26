@@ -6,7 +6,7 @@ const defaultOpenGraph: Metadata["openGraph"] = {
   title: seoMainTitle,
   type: "website",
   url: getServerSideURL(),
-  images: [{ url: "/logo.png", alt: "Логотип школы воллейбола LikeVolley" }],
+  images: [{ url: "/logo.png", alt: "Логотип клуба воллейбола LikeVolley" }],
 };
 
 export const mergeOpenGraph = (og?: Metadata["openGraph"]): Metadata["openGraph"] => {
