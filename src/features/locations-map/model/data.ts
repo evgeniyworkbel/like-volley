@@ -85,9 +85,8 @@ export const locationsMarkers: Record<CompanyCities, Array<DefaultMarkerProps>> 
       ...initialMarkerProps,
       id: "m7",
       title: "ул. Солтыса, 187/1 (технопарк)",
-      // todo: поменять координаты и ссылку после того как денис добавил филиал на яндекс карту
       coordinates: [27.644907, 53.902793],
-      redirectLink: "https://yandex.by/maps/-/CPxoBUly",
+      redirectLink: "https://yandex.by/maps/-/CXtkMFPz",
     },
     {
       ...initialMarkerProps,
